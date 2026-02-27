@@ -1,4 +1,4 @@
-# The File Scanner x ClamAV  
+# The File Scanner x clamav
 **made by networkbm**
 
 A local, terminal based file and directory scanning tool built in Python using **ClamAV**.  
